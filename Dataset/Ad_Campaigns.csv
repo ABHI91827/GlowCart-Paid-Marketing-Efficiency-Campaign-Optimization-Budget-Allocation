@@ -1,0 +1,61 @@
+campaign_id,campaign_name,marketing_channel,campaign_objective,campaign_start_date,campaign_end_date,allocated_budget_inr
+C001,Google_Acquisition_01,Google Ads,Sales,2026-07-01,2026-09-30,1024193.3
+C002,Google_Retargeting_02,Google Ads,Sales,2026-07-01,2026-09-30,1700334.24
+C003,Google_Product Launch_03,Google Ads,Sales,2026-07-01,2026-09-30,1348364.24
+C004,Google_Seasonal_04,Google Ads,Traffic,2026-07-01,2026-09-30,986519.54
+C005,Google_Acquisition_05,Google Ads,Sales,2026-07-01,2026-09-30,1665358.6
+C006,Google_Retargeting_06,Google Ads,Sales,2026-07-01,2026-09-30,2263429.87
+C007,Google_Product Launch_07,Google Ads,Sales,2026-07-01,2026-09-30,1060652.18
+C008,Google_Seasonal_08,Google Ads,Traffic,2026-07-01,2026-09-30,1400023.36
+C009,Google_Acquisition_09,Google Ads,Sales,2026-07-01,2026-09-30,1498215.82
+C010,Google_Retargeting_10,Google Ads,Sales,2026-07-01,2026-09-30,2354891.8
+C011,Google_Product Launch_11,Google Ads,Sales,2026-07-01,2026-09-30,1802387.62
+C012,Google_Seasonal_12,Google Ads,Traffic,2026-07-01,2026-09-30,1029497.45
+C013,Google_Acquisition_13,Google Ads,Lead Generation,2026-07-01,2026-09-30,1321488.88
+C014,Google_Retargeting_14,Google Ads,Sales,2026-07-01,2026-09-30,1880888.81
+C015,Google_Product Launch_15,Google Ads,Traffic,2026-07-01,2026-09-30,1915972.47
+C016,Google_Seasonal_16,Google Ads,Sales,2026-07-01,2026-09-30,1975256.73
+C017,Google_Acquisition_17,Google Ads,Lead Generation,2026-07-01,2026-09-30,1871326.11
+C018,Google_Retargeting_18,Google Ads,Sales,2026-07-01,2026-09-30,2235177.38
+C019,Google_Product Launch_19,Google Ads,Traffic,2026-07-01,2026-09-30,2064757.2
+C020,Google_Seasonal_20,Google Ads,Traffic,2026-07-01,2026-09-30,973765.9
+C021,Google_Acquisition_21,Google Ads,Sales,2026-07-01,2026-09-30,920385.62
+C022,Google_Retargeting_22,Google Ads,Traffic,2026-07-01,2026-09-30,1036900.24
+C023,Google_Product Launch_23,Google Ads,Sales,2026-07-01,2026-09-30,1967791.41
+C024,Google_Seasonal_24,Google Ads,Sales,2026-07-01,2026-09-30,1827008.47
+C025,Google_Acquisition_25,Google Ads,Traffic,2026-07-01,2026-09-30,1406185.54
+C026,Google_Retargeting_26,Google Ads,Sales,2026-07-01,2026-09-30,1061601.65
+C027,Google_Product Launch_27,Google Ads,Sales,2026-07-01,2026-09-30,1066619.45
+C028,Google_Seasonal_28,Google Ads,Traffic,2026-07-01,2026-09-30,1757717.38
+C029,Google_Acquisition_29,Google Ads,Sales,2026-07-01,2026-09-30,1020247.56
+C030,Google_Retargeting_30,Google Ads,Sales,2026-07-01,2026-09-30,1501231.29
+C031,Meta_Product Launch_31,Meta Ads,Sales,2026-07-01,2026-09-30,896960.09
+C032,Meta_Seasonal_32,Meta Ads,Traffic,2026-07-01,2026-09-30,627942.69
+C033,Meta_Acquisition_33,Meta Ads,Traffic,2026-07-01,2026-09-30,940872.4
+C034,Meta_Retargeting_34,Meta Ads,Sales,2026-07-01,2026-09-30,415735.19
+C035,Meta_Product Launch_35,Meta Ads,Sales,2026-07-01,2026-09-30,621805.54
+C036,Meta_Seasonal_36,Meta Ads,Sales,2026-07-01,2026-09-30,529400.16
+C037,Meta_Acquisition_37,Meta Ads,Sales,2026-07-01,2026-09-30,614775.71
+C038,Meta_Retargeting_38,Meta Ads,Sales,2026-07-01,2026-09-30,1105091.61
+C039,Meta_Product Launch_39,Meta Ads,Sales,2026-07-01,2026-09-30,725961.08
+C040,Meta_Seasonal_40,Meta Ads,Sales,2026-07-01,2026-09-30,1080173.52
+C041,Meta_Acquisition_41,Meta Ads,Sales,2026-07-01,2026-09-30,469927.08
+C042,Meta_Retargeting_42,Meta Ads,Sales,2026-07-01,2026-09-30,1239466.06
+C043,Meta_Product Launch_43,Meta Ads,Lead Generation,2026-07-01,2026-09-30,652915.66
+C044,Meta_Seasonal_44,Meta Ads,Sales,2026-07-01,2026-09-30,1218558.24
+C045,Meta_Acquisition_45,Meta Ads,Traffic,2026-07-01,2026-09-30,768624.82
+C046,Meta_Retargeting_46,Meta Ads,Sales,2026-07-01,2026-09-30,1029265.97
+C047,Meta_Product Launch_47,Meta Ads,Traffic,2026-07-01,2026-09-30,1003261.58
+C048,Meta_Seasonal_48,Meta Ads,Sales,2026-07-01,2026-09-30,851495.87
+C049,Meta_Acquisition_49,Meta Ads,Sales,2026-07-01,2026-09-30,1260251.93
+C050,Meta_Retargeting_50,Meta Ads,Sales,2026-07-01,2026-09-30,747126.99
+C051,Meta_Product Launch_51,Meta Ads,Sales,2026-07-01,2026-09-30,1330632.8
+C052,Meta_Seasonal_52,Meta Ads,Traffic,2026-07-01,2026-09-30,453448.69
+C053,Meta_Acquisition_53,Meta Ads,Sales,2026-07-01,2026-09-30,1096921.25
+C054,Meta_Retargeting_54,Meta Ads,Sales,2026-07-01,2026-09-30,1150697.2
+C055,Meta_Product Launch_55,Meta Ads,Sales,2026-07-01,2026-09-30,1152962.63
+C056,Meta_Seasonal_56,Meta Ads,Sales,2026-07-01,2026-09-30,898910.88
+C057,Meta_Acquisition_57,Meta Ads,Sales,2026-07-01,2026-09-30,499004.07
+C058,Meta_Retargeting_58,Meta Ads,Sales,2026-07-01,2026-09-30,955391.51
+C059,Meta_Product Launch_59,Meta Ads,Traffic,2026-07-01,2026-09-30,1210332.38
+C060,Meta_Seasonal_60,Meta Ads,Traffic,2026-07-01,2026-09-30,728606.39
